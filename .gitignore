@@ -1,0 +1,11 @@
+# Instructor materials (not for redistribution)
+professor_examples/
+
+# IDE / system
+.DS_Store
+.claude/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
